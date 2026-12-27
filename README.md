@@ -2,6 +2,18 @@
 
 A mod for the ZX Spectrum Next of the Spectrum game Pheenix, by M.W. Ward for Megadodo Software, with 256-colour pictures. The game plays as the original does. Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+<img src="docs/screenshots/mothership.png" width="256" height="192" alt="The mothership, with holes in its hull"> <img src="docs/screenshots/birds.png" width="256" height="192" alt="Large blue birds over the ship"> <img src="docs/screenshots/title.png" width="256" height="192" alt="The title">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Pheenix Enhancer](https://spun.nextbestnetwork.com/catalogue/z21j2t). On a Next with SPUN:
+
+```
+.spun get z21j2t
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/z21j2t/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/pheenix](https://www.stalepixels.com/dev/spooge/pheenix/).
+
 The program has nothing of the original in it. It reads the game's data from the original tape file, which must be yours to use.
 
 ## Play
