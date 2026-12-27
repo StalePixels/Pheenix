@@ -1,0 +1,9 @@
+# PHEENIX is the full path of this project.
+# The start-up: the NEX finds the original beside it and shows the title of the game.
+put $PHEENIX/build/release/Pheenix.nex /pheenix/Pheenix.nex
+put $PHEENIX/original/Pheenix.tap /pheenix/Pheenix.tap
+autostart .cd "/pheenix"
+autostart .nexload Pheenix.nex
+no-network
+layer2 18 end
+seconds 19
